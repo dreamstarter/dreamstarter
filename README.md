@@ -1,7 +1,7 @@
 # Hi, I'm Bryan (aka `dreamstarter`) 👋
 
 **Senior Software Engineer • Builder of tools, apps, and weirdly specific automations**  
-Indianapolis, IN · [dreamstarterstudio.com](https://www.dreamstarterstudio.com)
+Indianapolis, IN
 
 ---
 
@@ -57,7 +57,6 @@ Indianapolis, IN · [dreamstarterstudio.com](https://www.dreamstarterstudio.com)
 
 ### 🌐 Around the Web
 
-- 🌎 Website/Studio: [dreamstarterstudio.com](https://www.dreamstarterstudio.com)
 - 🧑‍💻 GitHub: you’re already here → **[@dreamstarter](https://github.com/dreamstarter)**
 
 ---
